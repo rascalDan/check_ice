@@ -1,7 +1,7 @@
 using gcc ;
 import package ;
-project
-  : requirements
+
+project check_ice : requirements
 			<define>ICE_CPP11_MAPPING
 			<cxxstd>20
 			<visibility>hidden
